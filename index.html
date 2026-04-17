@@ -8,6 +8,22 @@
 		<link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
 
 		<title>Four Card Feature Section | Frontend Mentor</title>
+		<meta name="description" content="Four card feature section - A professional landing page section showcasing reliable and efficient delivery powered by technology." />
+
+		<!-- Open Graph -->
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://your-domain.com/" />
+		<meta property="og:title" content="Four Card Feature Section | Frontend Mentor" />
+		<meta property="og:description" content="Showcase of reliable and efficient delivery powered by technology." />
+		<meta property="og:image" content="./design/desktop-design.jpg" />
+
+		<!-- Twitter -->
+		<meta property="twitter:card" content="summary_large_image" />
+		<meta property="twitter:url" content="https://your-domain.com/" />
+		<meta property="twitter:title" content="Four Card Feature Section | Frontend Mentor" />
+		<meta property="twitter:description" content="Showcase of reliable and efficient delivery powered by technology." />
+		<meta property="twitter:image" content="./design/desktop-design.jpg" />
+
 		<link rel="stylesheet" href="./styles.css" />
 	</head>
 	<body>
@@ -22,8 +38,8 @@
 
 			<div class="features">
 				<!-- Supervisor -->
-				<article class="card card--cyan">
-					<h2 class="card__title">Supervisor</h2>
+				<article class="card card--cyan" aria-labelledby="card-supervisor">
+					<h2 class="card__title" id="card-supervisor">Supervisor</h2>
 					<p class="card__description">Monitors activity to identify project roadblocks</p>
 					<div class="card__footer">
 						<img src="./images/icon-supervisor.svg" alt="" class="card__icon" aria-hidden="true" />
@@ -32,8 +48,8 @@
 
 				<div class="features__center-column">
 					<!-- Team Builder -->
-					<article class="card card--red">
-						<h2 class="card__title">Team Builder</h2>
+					<article class="card card--red" aria-labelledby="card-team-builder">
+						<h2 class="card__title" id="card-team-builder">Team Builder</h2>
 						<p class="card__description">Scans our talent network to create the optimal team for your project</p>
 						<div class="card__footer">
 							<img src="./images/icon-team-builder.svg" alt="" class="card__icon" aria-hidden="true" />
@@ -41,8 +57,8 @@
 					</article>
 
 					<!-- Karma -->
-					<article class="card card--orange">
-						<h2 class="card__title">Karma</h2>
+					<article class="card card--orange" aria-labelledby="card-karma">
+						<h2 class="card__title" id="card-karma">Karma</h2>
 						<p class="card__description">Regularly evaluates our talent to ensure quality</p>
 						<div class="card__footer">
 							<img src="./images/icon-karma.svg" alt="" class="card__icon" aria-hidden="true" />
@@ -51,8 +67,8 @@
 				</div>
 
 				<!-- Calculator -->
-				<article class="card card--blue">
-					<h2 class="card__title">Calculator</h2>
+				<article class="card card--blue" aria-labelledby="card-calculator">
+					<h2 class="card__title" id="card-calculator">Calculator</h2>
 					<p class="card__description">Uses data from past projects to provide better delivery estimates</p>
 					<div class="card__footer">
 						<img src="./images/icon-calculator.svg" alt="" class="card__icon" aria-hidden="true" />
