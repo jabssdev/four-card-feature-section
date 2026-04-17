@@ -3,17 +3,67 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="description" content="Four card feature section - A professional landing page section showcasing reliable and efficient delivery powered by technology." />
 
 		<link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
 
-		<title>Four card feature section</title>
+		<title>Four Card Feature Section | Frontend Mentor</title>
 		<link rel="stylesheet" href="./styles.css" />
 	</head>
 	<body>
-		Reliable, efficient delivery Powered by Technology Our Artificial Intelligence powered tools use millions of project data points to ensure that your project is successful Supervisor Monitors
-		activity to identify project roadblocks Team Builder Scans our talent network to create the optimal team for your project Karma Regularly evaluates our talent to ensure quality Calculator Uses
-		data from past projects to provide better delivery estimates
+		<main class="container">
+			<header class="header">
+				<h1 class="header__title">
+					<span class="header__title--light">Reliable, efficient delivery</span>
+					<span class="header__title--bold">Powered by Technology</span>
+				</h1>
+				<p class="header__description">Our Artificial Intelligence powered tools use millions of project data points to ensure that your project is successful</p>
+			</header>
 
-		<footer class="attribution">Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. Coded by <a href="#">Your Name Here</a>.</footer>
+			<div class="features">
+				<!-- Supervisor -->
+				<article class="card card--cyan">
+					<h2 class="card__title">Supervisor</h2>
+					<p class="card__description">Monitors activity to identify project roadblocks</p>
+					<div class="card__footer">
+						<img src="./images/icon-supervisor.svg" alt="" class="card__icon" aria-hidden="true" />
+					</div>
+				</article>
+
+				<div class="features__center-column">
+					<!-- Team Builder -->
+					<article class="card card--red">
+						<h2 class="card__title">Team Builder</h2>
+						<p class="card__description">Scans our talent network to create the optimal team for your project</p>
+						<div class="card__footer">
+							<img src="./images/icon-team-builder.svg" alt="" class="card__icon" aria-hidden="true" />
+						</div>
+					</article>
+
+					<!-- Karma -->
+					<article class="card card--orange">
+						<h2 class="card__title">Karma</h2>
+						<p class="card__description">Regularly evaluates our talent to ensure quality</p>
+						<div class="card__footer">
+							<img src="./images/icon-karma.svg" alt="" class="card__icon" aria-hidden="true" />
+						</div>
+					</article>
+				</div>
+
+				<!-- Calculator -->
+				<article class="card card--blue">
+					<h2 class="card__title">Calculator</h2>
+					<p class="card__description">Uses data from past projects to provide better delivery estimates</p>
+					<div class="card__footer">
+						<img src="./images/icon-calculator.svg" alt="" class="card__icon" aria-hidden="true" />
+					</div>
+				</article>
+			</div>
+		</main>
+
+		<footer class="attribution">
+			<p>Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>.</p>
+			<p>Coded by <a href="#">Your Name Here</a>.</p>
+		</footer>
 	</body>
 </html>
